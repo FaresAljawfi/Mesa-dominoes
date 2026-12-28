@@ -1,0 +1,19 @@
+{
+  "name": "mesa-dominoes",
+  "version": "1.0.0",
+  "description": "4-player remote multiplayer dominoes installable web app (PWA) with 2v2 teams, Free-for-All, Block, Draw, and All Fives.",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test tests/game.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}

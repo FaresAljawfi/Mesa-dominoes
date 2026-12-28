@@ -1,0 +1,26 @@
+{
+  "name": "Mesa Dominoes",
+  "short_name": "Mesa",
+  "description": "Play 4-player remote dominoes with friends — 2v2 teams, Free-for-All, Block, Draw, and All Fives.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d261b",
+  "theme_color": "#103122",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
